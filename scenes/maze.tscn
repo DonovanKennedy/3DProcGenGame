@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cpv1wuewfbjq7"]
+
+[ext_resource type="MeshLibrary" uid="uid://0lxl1giok6le" path="res://assets/DungeonMesh.tres" id="1_fgl6e"]
+[ext_resource type="Script" uid="uid://fpe2x22h6e8y" path="res://scripts/grid_map.gd" id="1_ol5qi"]
+
+[node name="Maze" type="Node3D" unique_id=335007218]
+
+[node name="GridMap" type="GridMap" parent="." unique_id=97479908]
+mesh_library = ExtResource("1_fgl6e")
+cell_size = Vector3(4, 4, 4)
+script = ExtResource("1_ol5qi")
+maze_width = 20
+maze_height = 20
+metadata/_editor_floor_ = Vector3(0, 0, 0)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1611497124]
+transform = Transform3D(1, 0, 0, 0, 1.1924881e-08, 1, 0, -1, 1.1924881e-08, 48.854248, 79.046555, 46.25708)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=388155150]
+transform = Transform3D(1, 0, 0, 0, 1.1924881e-08, 1, 0, -1, 1.1924881e-08, 0, 0, 0)

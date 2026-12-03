@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="3DProcGenGame"
-run/main_scene="uid://dvnt8xmeimpmg"
+run/main_scene="uid://cg0q16mk44v1w"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
