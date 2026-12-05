@@ -24,11 +24,15 @@ current = true
 one_shot = true
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=575016666]
-transform = Transform3D(1, 0, 0, 0, 0.8372171, 0.5468707, 0, -0.5468707, 0.8372171, 0.47630024, 0.18555102, -0.42231968)
+transform = Transform3D(1, 0, 0, 0, 0.045267224, 0.9989749, 0, -0.9989749, 0.045267224, 0.47630024, 0.24182543, -0.42231968)
 mesh = SubResource("CylinderMesh_stybm")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="MeshInstance3D" unique_id=1957137660]
 transform = Transform3D(1, 0, 0, 0, 0.8372171, -0.5468707, 0, 0.5468707, 0.8372171, -0.023078084, 0.3734269, 0.10528824)
 light_color = Color(0.9023695, 0.3769749, 1.92523e-07, 1)
-light_energy = 3.0
+light_energy = 0.0
 omni_range = 2.0395865
+
+[node name="SpotLight3D" type="SpotLight3D" parent="MeshInstance3D" unique_id=2099908190]
+transform = Transform3D(1, 0, 0, 0, 0.028322699, -0.99959886, 0, 0.99959886, 0.028322699, 0.004082203, 0.15795004, 0.0016146898)
+light_color = Color(0.9999996, 0.88140374, 0.6318547, 1)

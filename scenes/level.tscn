@@ -4,11 +4,10 @@
 [ext_resource type="MeshLibrary" uid="uid://0lxl1giok6le" path="res://assets/DungeonMesh.tres" id="2_w7c3h"]
 [ext_resource type="Script" uid="uid://fpe2x22h6e8y" path="res://scripts/grid_map.gd" id="3_w8frs"]
 
-[node name="Level" type="Node3D" unique_id=259297745]
+[sub_resource type="Environment" id="Environment_stybm"]
+background_mode = 1
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=907958831]
-transform = Transform3D(1, 0, 0, 0, 1.1924881e-08, 1, 0, -1, 1.1924881e-08, 0.23072815, -4.550537, 0)
-light_color = Color(0, 0, 0, 1)
+[node name="Level" type="Node3D" unique_id=259297745]
 
 [node name="Player" parent="." unique_id=905717839 instance=ExtResource("1_2q6dc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4432564, 3.8124828, 1.3035893)
@@ -17,3 +16,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4432564, 3.8124828, 1.30358
 mesh_library = ExtResource("2_w7c3h")
 cell_size = Vector3(4, 4, 4)
 script = ExtResource("3_w8frs")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=970843632]
+environment = SubResource("Environment_stybm")

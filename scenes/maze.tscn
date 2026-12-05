@@ -14,7 +14,7 @@ maze_height = 20
 metadata/_editor_floor_ = Vector3(0, 0, 0)
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1611497124]
-transform = Transform3D(1, 0, 0, 0, 1.1924881e-08, 1, 0, -1, 1.1924881e-08, 48.854248, 79.046555, 46.25708)
+transform = Transform3D(1, 0, 0, 0, 1.1924881e-08, 1, 0, -1, 1.1924881e-08, 48.854248, 64.949875, 41.16278)
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=388155150]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=722874998]
 transform = Transform3D(1, 0, 0, 0, 1.1924881e-08, 1, 0, -1, 1.1924881e-08, 0, 0, 0)
