@@ -20,8 +20,7 @@ metadata/_editor_floor_ = Vector3(0, 0, 0)
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=722874998]
 transform = Transform3D(1, 0, 0, 0, 1.1924881e-08, 1, 0, -1, 1.1924881e-08, 0, 0, 0)
 
-[node name="Player" parent="." unique_id=905717839 instance=ExtResource("4_8hln8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18024635, 11.532707, 0.27036476)
-
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1611497124]
 transform = Transform3D(1, 0, 0, 0, 1.1924881e-08, 1, 0, -1, 1.1924881e-08, 48.854248, 64.949875, 41.16278)
+
+[node name="Player" parent="." unique_id=905717839 instance=ExtResource("4_8hln8")]

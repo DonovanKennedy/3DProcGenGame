@@ -7,12 +7,19 @@ const sensitivity = 0.005
 var SPEED = 5.0
 
 @onready var camera := $Camera3D
+@onready var sound := $AudioStreamPlayer
 
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 func _physics_process(delta: float) -> void:
+	print(self.velocity.length())
+	# Play walking audio
+	if self.velocity.length() > 0 and not sound.playing:
+		sound.play()
+	elif self.velocity.length() <= 0:
+		sound.stop()
 	
 	# Add the gravity.
 	if not is_on_floor():

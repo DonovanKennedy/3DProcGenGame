@@ -7,7 +7,6 @@
 
 [sub_resource type="Environment" id="Environment_stybm"]
 background_mode = 1
-background_color = Color(0.87070966, 0.8707098, 0.87070966, 1)
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_stybm"]
 
