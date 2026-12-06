@@ -6,6 +6,9 @@ extends Node2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	# reset mouse
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	
 	# Set menu and button text
 	label.push_font_size(50)
 	label.add_text("Menu")

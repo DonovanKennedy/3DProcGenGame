@@ -1,5 +1,7 @@
 extends GridMap
 
+const door = preload("res://scenes/door.tscn")
+
 @export var maze_width: int = 10
 @export var maze_height: int = 10
 
@@ -77,9 +79,27 @@ func generate_maze():
 		stack.append(next)
 	
 func build_maze():
+	# Clear old state
 	clear()
+	var door_list = get_tree().get_nodes_in_group("doors")
+	for door in door_list:
+		door.queue_free()
 
+	var exit = door.instantiate()
+	exit.position = Vector3(2.385, 3.529, 1.927)
+	get_parent().add_child(exit)
+	exit.add_to_group("doors")
+
+	var count = 0
 	for cell in maze:
+		count += 1
+		
+		if count == 1:
+			if maze[cell] == 4:
+				exit.position = Vector3(2.0, 3.529, 2.5)
+				exit.rotation = Vector3(0, -PI/2, 0)
+			print(maze[cell])
+		
 		var connections = maze[cell]
 		var mesh_id = -1
 		var rotation = 0

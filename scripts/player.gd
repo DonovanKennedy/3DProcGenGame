@@ -1,26 +1,18 @@
 extends CharacterBody3D
 
 const walk_speed = 5.0
-const dash_speed = 50.0
 const JUMP_VELOCITY = 5.0
 const sensitivity = 0.005
 
 var SPEED = 5.0
 
 @onready var camera := $Camera3D
-@onready var dash_time := $DashTime
 
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 func _physics_process(delta: float) -> void:
-	# Handle dashing
-	if Input.is_action_just_pressed("dash") and dash_time.is_stopped():
-		dash()
-	if dash_time.is_stopped() and SPEED == dash_speed:
-		SPEED = walk_speed
-		dash_time.start(1.0)
 	
 	# Add the gravity.
 	if not is_on_floor():
@@ -57,7 +49,3 @@ func apply_look(look: Vector2) -> void:
 	var pitch_dir := -1.0
 	camera.rotate_x(look.y * pitch_dir)
 	camera.rotation.x = clamp(camera.rotation.x, deg_to_rad(-89), deg_to_rad(89))
-	
-func dash():
-	SPEED = dash_speed
-	dash_time.start(0.1)
