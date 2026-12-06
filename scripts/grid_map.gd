@@ -1,6 +1,6 @@
 extends GridMap
 
-const door = preload("res://scenes/door.tscn")
+var door = null
 
 @export var maze_width: int = 10
 @export var maze_height: int = 10
@@ -34,14 +34,14 @@ var maze: Dictionary = {}
 
 
 func _ready():
+	door = load("res://scenes/door.tscn")
 	generate_maze()
 	build_maze()
 	
 func _process(delta: float) -> void:
-	
-	if Input.is_action_just_pressed("ui_accept"):
-		regenerate_maze()
-	
+	pass
+	#if Input.is_action_just_pressed("ui_accept"):
+		#regenerate_maze()
 
 func generate_maze():
 	maze.clear()
@@ -87,7 +87,7 @@ func build_maze():
 
 	var exit = door.instantiate()
 	exit.position = Vector3(2.385, 3.529, 1.927)
-	get_parent().add_child(exit)
+	add_child(exit)
 	exit.add_to_group("doors")
 
 	var count = 0
@@ -98,7 +98,6 @@ func build_maze():
 			if maze[cell] == 4:
 				exit.position = Vector3(2.0, 3.529, 2.5)
 				exit.rotation = Vector3(0, -PI/2, 0)
-			print(maze[cell])
 		
 		var connections = maze[cell]
 		var mesh_id = -1
