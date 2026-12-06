@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bms21lc0mr26s"]
+
+[ext_resource type="PackedScene" uid="uid://bsc3mujwq4rqj" path="res://assets/3DGodotRobot.glb" id="1_uwnm8"]
+
+[node name="Monster" type="Node3D" unique_id=573359463]
+
+[node name="3DGodotRobot" parent="." unique_id=57053105 instance=ExtResource("1_uwnm8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.526062, 0, 1.458252)
