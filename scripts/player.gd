@@ -1,3 +1,4 @@
+class_name player
 extends CharacterBody3D
 
 const walk_speed = 5.0
