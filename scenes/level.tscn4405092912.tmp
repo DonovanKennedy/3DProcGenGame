@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dvnt8xmeimpmg"]
+
+[ext_resource type="PackedScene" uid="uid://b5momb2r42wkv" path="res://scenes/player.tscn" id="1_2q6dc"]
+[ext_resource type="MeshLibrary" uid="uid://0lxl1giok6le" path="res://assets/DungeonMesh.tres" id="2_w7c3h"]
+[ext_resource type="Script" uid="uid://fpe2x22h6e8y" path="res://scripts/grid_map.gd" id="3_w8frs"]
+[ext_resource type="PackedScene" uid="uid://bjd7oqq8dl8ve" path="res://scenes/enemy.tscn" id="4_mx8sn"]
+
+[sub_resource type="Environment" id="Environment_stybm"]
+background_mode = 1
+background_color = Color(1, 1, 1, 1)
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_yf5fn"]
+
+[node name="Level" type="Node3D" unique_id=259297745]
+
+[node name="Player" parent="." unique_id=905717839 instance=ExtResource("1_2q6dc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.299, 20, 36.53)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=970843632]
+environment = SubResource("Environment_stybm")
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1450191686]
+navigation_mesh = SubResource("NavigationMesh_yf5fn")
+
+[node name="Enemy" parent="NavigationRegion3D" unique_id=1111075842 instance=ExtResource("4_mx8sn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2, 3, 2)
+player_path = NodePath("../../Player")
+
+[node name="GridMap" type="GridMap" parent="NavigationRegion3D" unique_id=1147287095]
+mesh_library = ExtResource("2_w7c3h")
+cell_size = Vector3(4, 4, 4)
+script = ExtResource("3_w8frs")
