@@ -27,7 +27,7 @@ func _physics_process(delta: float) -> void:
 			var next_nav_point = nav_agent.get_next_path_position()
 			velocity = (next_nav_point - global_position).normalized() * SPEED
 	
-			look_at(Vector3(next_nav_point.x, global_position.y, next_nav_point.z), Vector3.UP)
+			look_at(Vector3(target.global_position.x, global_position.y, target.global_position.z), Vector3.UP)
 	
 	if get_slide_collision_count() > 0:
 		var id = get_last_slide_collision()
