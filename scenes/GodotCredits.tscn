@@ -35,3 +35,6 @@ size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 50
 text = "Credits"
 horizontal_alignment = 1
+
+[node name="Timer" type="Timer" parent="." unique_id=484021071]
+one_shot = true

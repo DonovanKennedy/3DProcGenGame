@@ -24,6 +24,10 @@ vertical_alignment = 1
 custom_minimum_size = Vector2(300, 50)
 layout_mode = 2
 
+[node name="about" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=562345974]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
 [node name="Credits" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=925177527]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2

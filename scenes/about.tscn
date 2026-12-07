@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://cskg3qbagvua8"]
+
+[ext_resource type="Script" uid="uid://c4pjn4fmfu2o0" path="res://scripts/about_page.gd" id="1_hx3vx"]
+[ext_resource type="PackedScene" uid="uid://cpv1wuewfbjq7" path="res://scenes/maze.tscn" id="2_j4mam"]
+
+[node name="About" type="Node2D" unique_id=1181708051]
+script = ExtResource("1_hx3vx")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1905318494]
+offset_right = 1152.0
+offset_bottom = 648.0
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=243571065]
+custom_minimum_size = Vector2(576, 648)
+layout_mode = 2
+alignment = 1
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="HBoxContainer" unique_id=1582502848]
+layout_mode = 2
+
+[node name="SubViewport" type="SubViewport" parent="HBoxContainer/SubViewportContainer" unique_id=1252936630]
+handle_input_locally = false
+size = Vector2i(576, 648)
+render_target_update_mode = 4
+
+[node name="Maze" parent="HBoxContainer/SubViewportContainer/SubViewport" unique_id=335007218 instance=ExtResource("2_j4mam")]
+
+[node name="title_text" type="RichTextLabel" parent="." unique_id=1921890069]
+offset_left = 70.0
+offset_top = 41.0
+offset_right = 486.0
+offset_bottom = 161.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="body_text" type="RichTextLabel" parent="." unique_id=229966810]
+offset_left = 65.0
+offset_top = 129.0
+offset_right = 495.0
+offset_bottom = 471.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="back" type="Button" parent="." unique_id=1222503764]
+custom_minimum_size = Vector2(150, 50)
+offset_left = 205.0
+offset_top = 501.0
+offset_right = 355.0
+offset_bottom = 551.0

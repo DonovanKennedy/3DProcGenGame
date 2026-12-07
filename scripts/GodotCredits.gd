@@ -1,5 +1,7 @@
 extends Node2D
 
+@onready var clock := $Timer
+
 const section_time := 1.0
 const line_time := 0.2
 const base_speed := 300
@@ -32,11 +34,8 @@ var credits = [
 	],[
 		"Art",
 		"",
-		""
-	],[
-		"Music",
-		"",
-		""
+		"Modular Dungeon Kit",
+		"Kenney"
 	],[
 		"Sound Effects",
 		"",
@@ -62,6 +61,8 @@ var credits = [
 	]
 ]
 
+func _ready() -> void:
+	clock.start(10.0)
 
 func _process(delta):
 	var scroll_speed = base_speed * delta
@@ -93,6 +94,9 @@ func _process(delta):
 				lines.erase(l)
 				l.queue_free()
 	elif started:
+		finish()
+		
+	if clock.is_stopped():
 		finish()
 
 func finish():

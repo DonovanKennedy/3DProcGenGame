@@ -14,7 +14,6 @@ func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 func _physics_process(delta: float) -> void:
-	print(self.velocity.length())
 	# Play walking audio
 	if self.velocity.length() > 0 and not sound.playing:
 		sound.play()

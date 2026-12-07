@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bfqjlsxu2qu5f"]
+
+[ext_resource type="Script" uid="uid://db68eawncjlpb" path="res://scripts/lose.gd" id="1_vjdtf"]
+
+[node name="Lose" type="Node2D" unique_id=100096652]
+script = ExtResource("1_vjdtf")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=672274364]
+offset_right = 1153.0
+offset_bottom = 648.0
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=443260147]
+layout_mode = 2
+alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="HBoxContainer/VBoxContainer" unique_id=259758867]
+custom_minimum_size = Vector2(300, 300)
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/VBoxContainer" unique_id=1458415683]
+layout_mode = 2
+
+[node name="menu" type="Button" parent="HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1759720807]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="HBoxContainer/VBoxContainer/HBoxContainer" unique_id=69670796]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="retry" type="Button" parent="HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1493159557]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
