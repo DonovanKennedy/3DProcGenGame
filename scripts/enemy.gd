@@ -40,6 +40,6 @@ func _physics_process(delta: float) -> void:
 		var id = get_last_slide_collision()
 		var collided = id.get_collider()
 		if id is KinematicCollision3D && collided is CharacterBody3D:
-			get_tree().change_scene_to_file("res://scenes/menu.tscn")
+			get_tree().change_scene_to_file("res://scenes/lose.tscn")
 	
 	move_and_slide()
