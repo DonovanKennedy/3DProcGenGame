@@ -42,7 +42,9 @@ var credits = [
 	],[
 		"Sound Effects",
 		"",
-		""
+		"Footstep Sound Courtesy of Pixabay",
+		"",
+		"https://pixabay.com/sound-effects/household-footsteps-in-a-hallway-47842/"
 	],[
 		"Testers",
 		"",
