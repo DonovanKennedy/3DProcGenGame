@@ -12,15 +12,13 @@ func _ready() -> void:
 	title.push_font_size(50)
 	body.push_font_size(20)
 	title.add_text("About")
-	body.add_text("In this game, you are lost in a spooky maze with a monster. Your only light source is a flashlight. Your only hope for survival is finding the door before the monster finds you.
+	body.add_text("In this game, you are lost in a spooky maze. Your only light source is a flashlight. Your only escape is the door at the end of the maze.
 This is an example of a random maze that you could be lost in. It changes every time you enter it. 
 Test this yourself by pressing Enter.")
 	menu.text = "Back to Menu"
 	
 	# Connect Button
 	menu.pressed.connect(_menu)
-	
-	# Set viewport
 	
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

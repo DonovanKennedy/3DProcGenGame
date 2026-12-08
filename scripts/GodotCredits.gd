@@ -32,7 +32,9 @@ var credits = [
 	],[
 		"Art",
 		"",
-		""
+		"Modular Dungeon Kit",
+		"",
+		"Kenney"
 	],[
 		"Music",
 		"",

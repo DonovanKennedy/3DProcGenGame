@@ -11,8 +11,8 @@ func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	
 	# Set menu and button text
-	label.push_font_size(50)
-	label.add_text("Menu")
+	label.push_font_size(40)
+	label.add_text("Spooky Maze")
 	level.text = "Play"
 	credits.text = "Credits"
 	about.text = "About"

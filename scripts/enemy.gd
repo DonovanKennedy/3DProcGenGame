@@ -15,6 +15,10 @@ func _ready() -> void:
 	state_machine = anim_tree.get("parameters/playback")
 
 func _physics_process(delta: float) -> void:
+	# Add the gravity.
+	if not is_on_floor():
+		velocity += get_gravity() * delta
+	
 	match state_machine.get_current_node():
 		"Idle":
 			raycast.look_at(target.global_position, Vector3.UP)
